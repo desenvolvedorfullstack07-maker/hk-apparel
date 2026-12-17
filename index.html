@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HK APPAREL — Premium Streetwear</title>
+<meta name="description" content="HK APPAREL premium streetwear. Oversized statement tees, rewards and outfit inspiration. Wear Your Identity.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f4f4f2;color:#111;font-family:Inter,Arial,Helvetica,sans-serif}
+button{font:inherit;cursor:pointer}img,svg{display:block;max-width:100%}
+.top{max-width:1280px;margin:auto;padding:26px 28px 8px;display:grid;grid-template-columns:1fr auto 1fr;align-items:start}
+.est,.designed{font-size:11px;letter-spacing:.18em;line-height:1.5;font-weight:700}.designed{text-align:right}
+.brand{text-align:center}.brand h1{font-family:Georgia,serif;font-size:clamp(34px,5vw,58px);letter-spacing:.08em;margin:0;font-weight:500}
+.brand h1 b{font-size:1.15em}.brand p{margin:2px 0;letter-spacing:.34em;font-size:12px}.brand em{font-family:Georgia,serif;font-size:18px}
+.stage{max-width:1280px;margin:auto;padding:22px 28px 10px;display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
+.phone{background:#fff;border:3px solid #111;border-radius:44px;overflow:hidden;box-shadow:0 24px 50px #0002;min-height:760px;position:relative;display:flex;flex-direction:column}
+.notch{height:24px;display:flex;justify-content:space-between;padding:7px 22px 0;font-size:11px;font-weight:700}
+.appbar{display:flex;align-items:center;justify-content:space-between;padding:8px 18px;border-bottom:1px solid #eee}
+.logo{font-family:Georgia,serif;font-size:30px;font-weight:700;letter-spacing:.04em}.icons{display:flex;gap:14px;align-items:center}
+.iconbtn{border:0;background:none;font-size:19px;position:relative;padding:2px}.badge{position:absolute;top:-7px;right:-9px;background:#111;color:#fff;border-radius:50%;font-size:9px;width:16px;height:16px;display:grid;place-items:center}
+.screen{padding:14px 16px 78px;overflow:auto;flex:1}.screen::-webkit-scrollbar{width:0}
+.hero{background:linear-gradient(100deg,#20211f 55%,#4a4a45);color:#fff;border-radius:8px;padding:22px 18px;min-height:190px;position:relative;overflow:hidden}
+.hero small{letter-spacing:.25em;font-size:10px}.hero h2{font-size:31px;line-height:.95;margin:10px 0;max-width:190px;letter-spacing:.02em}
+.hero button{background:#fff;border:0;padding:9px 18px;font-size:11px;letter-spacing:.16em;font-weight:800}
+.hero .model{position:absolute;right:-8px;bottom:-18px;width:190px;transform:rotate(-3deg);filter:drop-shadow(0 16px 16px #0008)}
+.sec{display:flex;justify-content:space-between;align-items:center;margin:22px 0 12px}.sec h3{font-size:13px;letter-spacing:.16em;margin:0}.sec a{font-size:11px;color:#555}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.card{border:1px solid #eee;border-radius:8px;padding:8px;background:#fff;position:relative;text-align:left;width:100%}
+.card .tee{background:#f3f1ec;border-radius:6px;padding:8px}.card h4{font-size:11px;margin:8px 0 3px}.card p{font-size:11px;margin:0;color:#444}
+.cat{text-align:center;font-size:9px;letter-spacing:.08em}.cat .tee{margin-bottom:6px}
+.fav{position:absolute;top:6px;right:6px;border:0;background:#ffffffd9;border-radius:50%;width:28px;height:28px;font-size:16px;z-index:2}.fav.on{color:#c4002f}
+.banner{background:#171817;color:#fff;border-radius:8px;padding:20px;margin-top:22px}.banner h3{margin:0 0 6px;font-size:20px}.banner p{font-size:12px;color:#ddd}
+.quote{font-size:12px;line-height:1.6;color:#333}.stars{letter-spacing:3px}
+.bottomnav{position:absolute;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #e8e8e8;display:grid;grid-template-columns:repeat(5,1fr);padding:9px 6px 12px;text-align:center;font-size:9px;z-index:5}
+.bottomnav button{border:0;background:none;display:grid;gap:3px;justify-items:center;color:#555}.bottomnav span{font-size:19px}.bottomnav .active{color:#111;font-weight:800}
+.product-hero{background:#f3f1ec;border-radius:10px;padding:18px;position:relative}.product-hero .fav{top:12px;right:12px}
+.view360{text-align:center;font-size:11px;letter-spacing:.14em;margin:12px}.price-row{display:flex;justify-content:space-between;gap:12px}.price-row h2{font-size:21px;margin:0}.price{font-weight:800}
+.muted{color:#666;font-size:12px;line-height:1.55}.label{font-size:11px;letter-spacing:.14em;font-weight:800;margin:20px 0 9px}
+.swatches,.sizes{display:flex;gap:10px;flex-wrap:wrap}.swatch{width:34px;height:34px;border-radius:50%;border:2px solid #ddd}.swatch.on{outline:2px solid #111;outline-offset:2px}
+.size{border:1px solid #ccc;background:#fff;padding:9px 14px;border-radius:6px}.size.on{background:#111;color:#fff}
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center;font-size:9px;line-height:1.35}.features div{border:1px solid #eee;border-radius:8px;padding:10px 4px}.features span{font-size:21px;display:block;margin-bottom:5px}
+.addcart{position:absolute;left:16px;right:16px;bottom:66px;background:#111;color:#fff;border:0;border-radius:8px;padding:16px;font-weight:800;letter-spacing:.12em;z-index:6}
+.hello{font-size:19px;letter-spacing:.04em;margin:4px 0}.rewards{background:#111;color:#fff;border-radius:10px;padding:18px;display:flex;justify-content:space-between;align-items:center;margin:16px 0}
+.rewards small{letter-spacing:.18em}.rewards strong{display:block;font-size:24px;margin-top:5px}.crown{font-size:34px}
+.outfit{height:132px;border-radius:8px;overflow:hidden;background:#ddd;position:relative}.outfit .tee{height:100%;display:grid;place-items:center}.outfit svg{width:82%}
+.perks{max-width:1280px;margin:8px auto 34px;padding:0 28px;display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.perk{background:#fff;border:1px solid #e5e5e0;padding:20px 26px;display:flex;gap:16px;align-items:center}.perk span{font-size:34px}.perk h3{margin:0 0 4px;font-size:13px;letter-spacing:.16em}.perk p{margin:0;color:#666;font-size:12px}
+.drawer{position:fixed;inset:0;background:#0008;display:none;z-index:50}.drawer.open{display:block}
+.panel{position:absolute;right:0;top:0;bottom:0;width:min(430px,94vw);background:#fff;padding:24px;overflow:auto;box-shadow:-20px 0 50px #0003}
+.panel h2{font-family:Georgia,serif;letter-spacing:.06em}.close{float:right;border:0;background:none;font-size:26px}
+.search{width:100%;padding:14px;border:1px solid #ccc;border-radius:8px;font-size:16px}
+.cartline{display:grid;grid-template-columns:74px 1fr auto;gap:12px;align-items:center;border-bottom:1px solid #eee;padding:12px 0}.cartline .tee{background:#f3f1ec;border-radius:8px;padding:6px}
+.qty button{width:28px;height:28px;border:1px solid #ccc;background:#fff}.checkout{width:100%;background:#111;color:#fff;border:0;padding:16px;border-radius:8px;font-weight:800;margin-top:18px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,80px);background:#111;color:#fff;padding:13px 20px;border-radius:999px;z-index:80;transition:.3s;box-shadow:0 12px 30px #0004}.toast.show{transform:translate(-50%,0)}
+.mobile-nav{display:none}
+@media(max-width:980px){.stage{grid-template-columns:1fr;max-width:520px}.phone{min-height:780px}.phone[data-view]{display:none}.phone[data-view].show{display:flex}.perks{grid-template-columns:1fr;max-width:520px}.top{grid-template-columns:1fr}.est,.designed{display:none}.mobile-nav{display:grid;position:fixed;left:12px;right:12px;bottom:12px;background:#111;color:#fff;border-radius:999px;grid-template-columns:repeat(3,1fr);padding:8px;z-index:40;box-shadow:0 16px 40px #0005}.mobile-nav button{background:none;border:0;color:#fff;padding:9px}.mobile-nav .active{background:#fff;color:#111;border-radius:999px;font-weight:800}body{padding-bottom:76px}}
+</style></head>
+<body>
+<header class="top"><div class="est">EST.<br>2024</div><div class="brand"><h1><b>HK</b> HK APPAREL</h1><p>— PREMIUM STREETWEAR —</p><em>Wear Your Identity.</em></div><div class="designed">DESIGNED<br>TO STAND OUT</div></header>
+
+<main class="stage">
+<!-- HOME -->
+<section class="phone show" data-view="home" aria-label="HK Apparel home">
+ <div class="notch"><span>9:41</span><span>●●● ▰</span></div>
+ <div class="appbar"><button class="iconbtn" onclick="toast('Menu: New Drop · Collections · Best Sellers · Rewards')">☰</button><div class="logo">HK</div><div class="icons"><button class="iconbtn" onclick="openPanel('search')" aria-label="Search">⌕</button><button class="iconbtn" onclick="openPanel('cart')" aria-label="Cart">🛍<span class="badge cart-count">0</span></button></div></div>
+ <div class="screen">
+  <div class="hero"><small>NEW DROP</small><h2>OVERSIZED<br>STATEMENT<br>TEES</h2><button onclick="showView('product')">SHOP NOW</button><div class="model" id="heroTee"></div></div>
+  <div class="sec"><h3>FEATURED COLLECTIONS</h3><a href="#" onclick="openPanel('search');return false">View All</a></div>
+  <div class="grid4" id="collections"></div>
+  <div class="sec"><h3>BEST SELLERS</h3><a href="#" onclick="openPanel('search');return false">View All</a></div>
+  <div class="grid3" id="best"></div>
+  <div class="banner"><h3>BUILT DIFFERENT. WORN PROUD.</h3><p>Premium heavyweight cotton, limited graphics and fits made to stand out.</p><button onclick="showView('profile')" style="background:#fff;border:0;padding:9px 14px;font-weight:800">JOIN HK REWARDS</button></div>
+  <div class="sec"><h3>WHAT OUR COMMUNITY SAYS</h3></div>
+  <p class="quote"><span class="stars">★★★★★</span><br>“The fit, fabric and print quality feel premium. My new everyday statement tee.”</p>
+ </div>
+ <nav class="bottomnav" data-nav></nav>
+</section>
+
+<!-- PRODUCT -->
+<section class="phone" data-view="product" aria-label="Original Veirdo Tee product">
+ <div class="notch"><span>9:41</span><span>●●● ▰</span></div>
+ <div class="appbar"><button class="iconbtn" onclick="showView('home')">‹</button><div class="logo">HK</div><div class="icons"><button class="iconbtn fav-main" onclick="toggleFav(3,this)">♡</button><button class="iconbtn" onclick="openPanel('cart')">🛍<span class="badge cart-count">0</span></button></div></div>
+ <div class="screen">
+  <div class="product-hero" id="productHero"></div>
+  <div class="view360">⟳&nbsp; 360° VIEW</div>
+  <div class="price-row"><h2>Original Veirdo Tee</h2><div class="price">₹1,299</div></div>
+  <p class="muted">Premium heavyweight cotton tee with bold chest print. Built for comfort. Made to stand out.</p>
+  <div class="label">COLOR: <span id="colorName">Ecru</span></div>
+  <div class="swatches" id="swatches"></div>
+  <div class="label">SIZE</div>
+  <div class="sizes" id="sizes"></div>
+  <div class="label">MATERIAL &amp; FEATURES</div>
+  <div class="features">
+   <div><span>☁</span>100%<br>Premium Cotton</div><div><span>▦</span>240 GSM<br>Heavyweight</div><div><span>≋</span>Breathable<br>Fabric</div><div><span>✦</span>Pre-shrunk<br>Fabric</div>
+  </div>
+  <p class="muted" style="margin-top:18px">Free shipping on prepaid orders · Easy 7-day exchange · Secure checkout</p>
+ </div>
+ <button class="addcart" onclick="addToCart(3)">ADD TO CART · ₹1,299</button>
+ <nav class="bottomnav" data-nav></nav>
+</section>
+
+<!-- PROFILE -->
+<section class="phone" data-view="profile" aria-label="HK Rewards profile">
+ <div class="notch"><span>9:41</span><span>●●● ▰</span></div>
+ <div class="appbar"><button class="iconbtn" onclick="showView('home')">☰</button><div class="logo">HK</div><div class="icons"><button class="iconbtn" onclick="openPanel('search')">⌕</button><button class="iconbtn" onclick="toast('No new notifications')">♢</button></div></div>
+ <div class="screen">
+  <h2 class="hello">HELLO, STREETWEAR LOVER 👋</h2><p class="muted">Let's upgrade your style game.</p>
+  <div class="rewards"><div><small>HK REWARDS</small><span>GOLD MEMBER</span><strong>3,250 Points</strong></div><div class="crown">♛</div></div>
+  <div class="sec"><h3>OUTFIT INSPIRATION</h3><a href="#" onclick="openPanel('search');return false">View All</a></div>
+  <div class="grid3" id="outfits"></div>
+  <div class="sec"><h3>RECENTLY PURCHASED</h3><a href="#" onclick="openPanel('cart');return false">View All</a></div>
+  <div class="grid3" id="recent"></div>
+  <div class="sec"><h3>STYLE RECOMMENDATIONS</h3><a href="#" onclick="openPanel('search');return false">View All</a></div>
+  <div class="grid3" id="recommended"></div>
+  <div class="banner"><h3>YOUR FAVORITES</h3><p id="favSummary">Tap ♡ on any tee to save it here.</p><button onclick="openPanel('favorites')" style="background:#fff;border:0;padding:9px 14px;font-weight:800">VIEW FAVORITES</button></div>
+ </div>
+ <nav class="bottomnav" data-nav></nav>
+</section>
+</main>
+
+<section class="perks">
+ <div class="perk"><span>☁</span><div><h3>PREMIUM COTTON</h3><p>Luxurious comfort, built to last.</p></div></div>
+ <div class="perk"><span>♧</span><div><h3>SUSTAINABLE FABRIC</h3><p>Eco-friendly materials for a better tomorrow.</p></div></div>
+ <div class="perk"><span>◎</span><div><h3>WORLDWIDE SHIPPING</h3><p>Delivering style to your doorstep.</p></div></div>
+</section>
+
+<nav class="mobile-nav"><button class="active" data-m="home" onclick="showView('home')">Home</button><button data-m="product" onclick="showView('product')">Product</button><button data-m="profile" onclick="showView('profile')">Profile</button></nav>
+
+<div class="drawer" id="drawer" onclick="if(event.target===this)closePanel()"><aside class="panel">
+<button class="close" onclick="closePanel()">×</button><h2 id="panelTitle">Search</h2><div id="panelBody"></div>
+</aside></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const products=[
+{id:1,name:'Chaos Club Tee',price:1199,color:'#151515',ink:'#e8dcc3',art:'CHAOS CLUB',tag:'BEST SELLER'},
+{id:2,name:'No Rules Tee',price:1199,color:'#211d2b',ink:'#b9a7ff',art:'NO RULES',tag:'NEW'},
+{id:3,name:'Original Veirdo Tee',price:1299,color:'#f1eadc',ink:'#8a3b12',art:'ORIGINAL',tag:'ICON'},
+{id:4,name:'Oversized Graphic Tee',price:1399,color:'#e9e4da',ink:'#111',art:'HK WORLD',tag:'NEW DROP'},
+{id:5,name:'Tokyo Street Tee',price:1249,color:'#f5f5f2',ink:'#b51f24',art:'TOKYO',tag:'LIMITED'},
+{id:6,name:'Vintage Wash Tee',price:1149,color:'#5a5b52',ink:'#f0e6cf',art:'VINTAGE',tag:'ESSENTIAL'},
+{id:7,name:'Exodus Black Tee',price:1299,color:'#101010',ink:'#d6a94f',art:'EXODUS',tag:'BEST SELLER'},
+{id:8,name:'Cream Logo Tee',price:999,color:'#efe6d4',ink:'#111',art:'HK',tag:'ESSENTIAL'},
+{id:9,name:'Olive Utility Tee',price:1199,color:'#4b513f',ink:'#f3ead2',art:'UTILITY',tag:'NEW'}];
+let cart=JSON.parse(localStorage.getItem('hk-cart')||'[]');
+let favorites=new Set(JSON.parse(localStorage.getItem('hk-favorites')||'[]'));
+let selectedColor='Ecru',selectedSize='M';
+const money=n=>'₹'+n.toLocaleString('en-IN');
+function tee(p,large=false){return `<svg viewBox="0 0 300 300" role="img" aria-label="${p.name}">
+<path d="M105 42 Q150 78 195 42 L255 78 L218 128 L205 112 L205 262 L95 262 L95 112 L82 128 L45 78 Z" fill="${p.color}" stroke="#0003" stroke-width="3"/>
+<path d="M105 42 Q150 82 195 42 Q150 62 105 42" fill="#0002"/>
+<circle cx="150" cy="142" r="${large?54:46}" fill="none" stroke="${p.ink}" stroke-width="3" opacity=".75"/>
+<text x="150" y="137" text-anchor="middle" font-family="Georgia" font-weight="700" font-size="${p.art.length>8?24:31}" fill="${p.ink}">${p.art.split(' ')[0]}</text>
+<text x="150" y="166" text-anchor="middle" font-family="Arial" letter-spacing="3" font-size="13" fill="${p.ink}">${p.art.split(' ').slice(1).join(' ')||'HK APPAREL'}</text>
+<text x="150" y="196" text-anchor="middle" font-family="Arial" font-size="10" letter-spacing="2" fill="${p.ink}">WEAR YOUR IDENTITY</text></svg>`}
+function card(p){return `<article class="card"><button class="fav ${favorites.has(p.id)?'on':''}" onclick="toggleFav(${p.id},this)" aria-label="Favorite ${p.name}">${favorites.has(p.id)?'♥':'♡'}</button>
+<button style="border:0;background:none;padding:0;width:100%;text-align:left" onclick="showView('product')"><div class="tee">${tee(p)}</div><h4>${p.name}</h4><p>${money(p.price)}</p></button></article>`}
+function render(){
+ document.getElementById('heroTee').innerHTML=tee(products[0],true);
+ document.getElementById('collections').innerHTML=['OVERSIZED','GRAPHIC','ESSENTIALS','LIMITED'].map((c,i)=>`<div class="cat"><div class="tee" style="background:#f3f1ec;border-radius:6px;padding:6px">${tee(products[i+3])}</div>${c}</div>`).join('');
+ document.getElementById('best').innerHTML=products.slice(0,3).map(card).join('');
+ document.getElementById('productHero').innerHTML=tee(products[2],true);
+ document.getElementById('outfits').innerHTML=products.slice(3,6).map(p=>`<div class="outfit"><div class="tee">${tee(p)}</div></div>`).join('');
+ document.getElementById('recent').innerHTML=products.slice(6,9).map(card).join('');
+ document.getElementById('recommended').innerHTML=[products[6],products[7],products[2]].map(card).join('');
+ document.querySelectorAll('.cart-count').forEach(e=>e.textContent=cart.reduce((a,i)=>a+i.qty,0));
+ document.getElementById('favSummary').textContent=favorites.size?`${favorites.size} favorite tee(s) saved in your HK closet.`:'Tap ♡ on any tee to save it here.';
+ const fm=document.querySelector('.fav-main'); if(fm){fm.textContent=favorites.has(3)?'♥':'♡';fm.style.color=favorites.has(3)?'#c4002f':''}
+ localStorage.setItem('hk-cart',JSON.stringify(cart));localStorage.setItem('hk-favorites',JSON.stringify([...favorites]));
+}
+const navItems=[['home','⌂','Home'],['search','⌕','Shop'],['favorites','♡','Favorites'],['cart','🛍','Cart'],['profile','○','Profile']];
+document.querySelectorAll('[data-nav]').forEach((nav,idx)=>{const current=['home','product','profile'][idx];
+ nav.innerHTML=navItems.map(([k,icon,label])=>`<button class="${(current===k||(current==='product'&&k==='search'))?'active':''}" onclick="${['home','profile'].includes(k)?`showView('${k}')`:`openPanel('${k}')`}"><span>${icon}</span>${label}</button>`).join('')});
+function showView(v){document.querySelectorAll('.phone').forEach(p=>p.classList.toggle('show',p.dataset.view===v));
+ document.querySelectorAll('.mobile-nav button').forEach(b=>b.classList.toggle('active',b.dataset.m===v));
+ if(window.innerWidth<=980)window.scrollTo({top:0,behavior:'smooth'})}
+function toggleFav(id,el){favorites.has(id)?favorites.delete(id):favorites.add(id);render();toast(favorites.has(id)?'Saved to favorites ♥':'Removed from favorites')}
+function addToCart(id){const key=id+'-'+selectedColor+'-'+selectedSize;const found=cart.find(i=>i.key===key);
+ found?found.qty++:cart.push({key,id,color:selectedColor,size:selectedSize,qty:1});render();toast(`Added to cart · ${selectedColor} · Size ${selectedSize}`);openPanel('cart')}
+function changeQty(key,d){const item=cart.find(i=>i.key===key);if(!item)return;item.qty+=d;if(item.qty<1)cart=cart.filter(i=>i.key!==key);render();openPanel('cart')}
+function openPanel(type){const d=document.getElementById('drawer'),t=document.getElementById('panelTitle'),b=document.getElementById('panelBody');d.classList.add('open');
+ if(type==='search'){t.textContent='Search HK APPAREL';b.innerHTML=`<input class="search" id="q" placeholder="Search tees, collections..." oninput="searchProducts(this.value)"><div id="results" style="margin-top:16px"></div>`;searchProducts('');setTimeout(()=>document.getElementById('q').focus(),50)}
+ if(type==='favorites'){t.textContent='Your Favorites';const list=products.filter(p=>favorites.has(p.id));b.innerHTML=list.length?`<div class="grid2">${list.map(card).join('')}</div>`:'<p class="muted">No favorites yet. Tap ♡ on a tee.</p>'}
+ if(type==='cart'){t.textContent='Your Cart';const total=cart.reduce((a,i)=>a+products.find(p=>p.id===i.id).price*i.qty,0);
+  b.innerHTML=cart.length?cart.map(i=>{const p=products.find(x=>x.id===i.id);return `<div class="cartline"><div class="tee">${tee(p)}</div><div><b>${p.name}</b><p class="muted">${i.color} · Size ${i.size}<br>${money(p.price)}</p><div class="qty"><button onclick="changeQty('${i.key}',-1)">−</button> ${i.qty} <button onclick="changeQty('${i.key}',1)">+</button></div></div><b>${money(p.price*i.qty)}</b></div>`}).join('')+
+  `<div class="price-row" style="margin-top:18px"><span>Subtotal</span><b>${money(total)}</b></div><p class="muted">Shipping calculated at checkout. HK Rewards points apply on completed orders.</p><button class="checkout" onclick="toast('Demo checkout — connect payment gateway to go live')">CHECKOUT · ${money(total)}</button>`
+  :'<p class="muted">Your cart is empty.</p><button class="checkout" onclick="closePanel();showView(\'product\')">SHOP BEST SELLER</button>'}}
+function searchProducts(q){q=q.toLowerCase().trim();const list=products.filter(p=>(p.name+' '+p.art+' '+p.tag).toLowerCase().includes(q));
+ document.getElementById('results').innerHTML=list.length?`<div class="grid2">${list.map(card).join('')}</div>`:'<p class="muted">No tees found.</p>'}
+function closePanel(){document.getElementById('drawer').classList.remove('open')}
+let toastTimer;function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),2600)}
+const colors=[['Ecru','#f1eadc'],['Black','#151515'],['Olive','#555b45'],['White','#fff']];
+document.getElementById('swatches').innerHTML=colors.map(([n,c],i)=>`<button class="swatch ${i===0?'on':''}" style="background:${c}" aria-label="${n}" onclick="selectedColor='${n}';document.getElementById('colorName').textContent='${n}';document.querySelectorAll('.swatch').forEach(x=>x.classList.remove('on'));this.classList.add('on')"></button>`).join('');
+document.getElementById('sizes').innerHTML=['S','M','L','XL','XXL'].map(s=>`<button class="size ${s==='M'?'on':''}" onclick="selectedSize='${s}';document.querySelectorAll('.size').forEach(x=>x.classList.remove('on'));this.classList.add('on')">${s}</button>`).join('');
+render();
+</script></body></html>
